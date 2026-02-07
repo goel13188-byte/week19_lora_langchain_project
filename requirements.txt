@@ -1,0 +1,10 @@
+
+torch
+transformers
+peft
+datasets
+accelerate
+langchain
+langchain-community
+chromadb
+sentence-transformers
